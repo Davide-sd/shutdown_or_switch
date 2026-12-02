@@ -10,6 +10,11 @@ ConfigModel {
     ConfigCategory {
         name: i18nc("@title", "General")
         icon: "preferences-desktop-user"
-        source: "configGeneral.qml"
+        source: "config/configGeneral.qml"
+    }
+    ConfigCategory {
+        name: i18nc("Appearance")
+        icon: "applications-graphics"
+        source: "config/configAppearance.qml"
     }
 }
