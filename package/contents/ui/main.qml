@@ -255,7 +255,7 @@ PlasmoidItem {
             ActionListDelegate {
                 id: suspendButton
                 text: showText ? i18nc("@action", "Suspend") : ""
-                icon.name: Qt.resolvedUrl("../icons/suspend-moon.svg")
+                icon.name: "system-suspend"
                 visible: sm.canSuspend && showSuspend
                 onClicked: sm.suspend()
             }
@@ -263,7 +263,7 @@ PlasmoidItem {
             ActionListDelegate {
                 id: turnOffDisplaysButton
                 text: showText ? i18nc("@action", "Turn Off Displays") : ""
-                icon.name: Qt.resolvedUrl("../icons/turn-off-displays.svg")
+                icon.name: "display"
                 visible: showTurnOffDisplays
                 onClicked: executable.exec("kscreen-doctor --dpms off")
             }
