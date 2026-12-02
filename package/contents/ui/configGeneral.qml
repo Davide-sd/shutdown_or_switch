@@ -34,6 +34,25 @@ KCM.SimpleKCM {
     property alias cfg_showText: showText.checked
     property alias cfg_icon: icon.text
 
+    property bool cfg_showIconDefault
+    property bool cfg_showNameDefault
+    property bool cfg_showFullNameDefault
+    property int cfg_shutdownConfirmationDefault
+    property int cfg_rebootConfirmationDefault
+    property int cfg_logoutConfirmationDefault
+    property bool cfg_showNewSessionDefault
+    property bool cfg_showLockScreenDefault
+    property bool cfg_showLogOutDefault
+    property bool cfg_showRestartDefault
+    property bool cfg_showShutdownDefault
+    property bool cfg_showSuspendDefault
+    property bool cfg_showTurnOffDisplaysDefault
+    property bool cfg_showSuspendThenHibernateDefault
+    property bool cfg_showHibernateDefault
+    property bool cfg_showUsersDefault
+    property bool cfg_showTextDefault
+    property string cfg_iconDefault
+
     Kirigami.FormLayout {
         QtControls.ButtonGroup {
             id: nameGroup
