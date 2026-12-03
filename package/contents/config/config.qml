@@ -13,7 +13,7 @@ ConfigModel {
         source: "config/configGeneral.qml"
     }
     ConfigCategory {
-        name: i18nc("Appearance")
+        name: i18nc("@title", "Appearance")
         icon: "applications-graphics"
         source: "config/configAppearance.qml"
     }
