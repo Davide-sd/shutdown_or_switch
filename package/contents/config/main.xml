@@ -63,6 +63,9 @@
   </group>
 
   <group name="Appearance">
+    <entry name="iconNewSession" type="String">
+        <default>system-switch-user</default>
+    </entry>
     <entry name="iconLockScreen" type="String">
         <default>system-lock-screen</default>
     </entry>

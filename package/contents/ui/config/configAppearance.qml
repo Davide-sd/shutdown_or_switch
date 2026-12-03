@@ -14,6 +14,7 @@ import org.kde.kcmutils as KCM
 import org.kde.iconthemes as KIconThemes
 
 KCM.SimpleKCM {
+    property alias cfg_iconNewSession: iconNewSessionText.text
     property alias cfg_iconLockScreen: iconLockScreenText.text
     property alias cfg_iconLogOut: iconLogOutText.text
     property alias cfg_iconShutDown: iconShutDownText.text
@@ -41,6 +42,23 @@ KCM.SimpleKCM {
 
             Item {
                 Kirigami.FormData.isSection: true
+            }
+
+            RowLayout {
+                Kirigami.FormData.label: i18nc("@title:label", "New Session:")
+
+                QtControls.TextField {
+                    id: iconNewSessionText
+                    implicitWidth: 300
+                }
+
+                QtControls.Button {
+                    icon.name: "folder"
+                    onClicked: {
+                        currentIconField = iconNewSessionText;
+                        iconDialog.open()
+                    }
+                }
             }
 
             RowLayout {

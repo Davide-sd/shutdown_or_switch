@@ -41,6 +41,7 @@ PlasmoidItem {
     readonly property int shutdownConfirmation: Plasmoid.configuration.shutdownConfirmation - 1
     readonly property int rebootConfirmation: Plasmoid.configuration.rebootConfirmation - 1
     readonly property int logoutConfirmation: Plasmoid.configuration.logoutConfirmation - 1
+    readonly property string iconNewSession: Plasmoid.configuration.iconNewSession
     readonly property string iconLockScreen: Plasmoid.configuration.iconLockScreen
     readonly property string iconLogOut: Plasmoid.configuration.iconLogOut
     readonly property string iconReboot: Plasmoid.configuration.iconReboot
@@ -218,7 +219,7 @@ PlasmoidItem {
             ActionListDelegate {
                 id: newSessionButton
                 text: showText ? i18nc("@action", "New Session") : ""
-                icon.name: "system-switch-user"
+                icon.name: iconNewSession
                 visible: sessionsModel.canStartNewSession && showNewSession
                 KeyNavigation.up: userList.count > 0 ? userList.itemAtIndex(userList.count - 1) : currentUserItem.nextItemInFocusChain()
                 KeyNavigation.down: lockScreenButton
