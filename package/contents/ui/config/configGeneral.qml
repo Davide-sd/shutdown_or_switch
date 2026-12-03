@@ -127,26 +127,6 @@ KCM.SimpleKCM {
             }
         }
 
-        // Item {
-        //     Kirigami.FormData.isSection: true
-        // }
-
-        // RowLayout {
-        //     Kirigami.FormData.label: i18nc("@title:label", "Icon:")
-
-        //     QtControls.TextField {
-        //         id: icon
-        //         implicitWidth: 300
-        //     }
-
-        //     QtControls.Button {
-        //         icon.name: "folder"
-        //         onClicked: {
-        //             iconDialog.open()
-        //         }
-        //     }
-        // }
-
         Item {
             Kirigami.FormData.isSection: true
         }
