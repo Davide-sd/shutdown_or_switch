@@ -14,6 +14,7 @@ import org.kde.kcmutils as KCM
 import org.kde.iconthemes as KIconThemes
 
 KCM.SimpleKCM {
+    property alias cfg_icon: iconWidgetText.text
     property alias cfg_iconNewSession: iconNewSessionText.text
     property alias cfg_iconLockScreen: iconLockScreenText.text
     property alias cfg_iconLogOut: iconLogOutText.text
@@ -42,6 +43,23 @@ KCM.SimpleKCM {
 
             Item {
                 Kirigami.FormData.isSection: true
+            }
+
+            RowLayout {
+                Kirigami.FormData.label: i18nc("@title:label", "Widget Icon:")
+
+                QtControls.TextField {
+                    id: iconWidgetText
+                    implicitWidth: 300
+                }
+
+                QtControls.Button {
+                    icon.name: "folder"
+                    onClicked: {
+                        currentIconField = iconWidgetText;
+                        iconDialog.open()
+                    }
+                }
             }
 
             RowLayout {

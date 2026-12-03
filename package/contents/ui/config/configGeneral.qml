@@ -12,7 +12,6 @@ import QtQuick.Dialogs
 
 import org.kde.kirigami as Kirigami
 import org.kde.kcmutils as KCM
-import org.kde.iconthemes as KIconThemes
 
 KCM.SimpleKCM {
     property bool cfg_showIcon
@@ -32,7 +31,6 @@ KCM.SimpleKCM {
     property alias cfg_showHibernate: showHibernate.checked
     property alias cfg_showUsers: showUsers.checked
     property alias cfg_showText: showText.checked
-    property alias cfg_icon: icon.text
 
     property bool cfg_showIconDefault
     property bool cfg_showNameDefault
@@ -51,7 +49,6 @@ KCM.SimpleKCM {
     property bool cfg_showHibernateDefault
     property bool cfg_showUsersDefault
     property bool cfg_showTextDefault
-    property string cfg_iconDefault
 
     Kirigami.FormLayout {
         QtControls.ButtonGroup {
@@ -130,25 +127,25 @@ KCM.SimpleKCM {
             }
         }
 
-        Item {
-            Kirigami.FormData.isSection: true
-        }
+        // Item {
+        //     Kirigami.FormData.isSection: true
+        // }
 
-        RowLayout {
-            Kirigami.FormData.label: i18nc("@title:label", "Icon:")
+        // RowLayout {
+        //     Kirigami.FormData.label: i18nc("@title:label", "Icon:")
 
-            QtControls.TextField {
-                id: icon
-                implicitWidth: 300
-            }
+        //     QtControls.TextField {
+        //         id: icon
+        //         implicitWidth: 300
+        //     }
 
-            QtControls.Button {
-                icon.name: "folder"
-                onClicked: {
-                    iconDialog.open()
-                }
-            }
-        }
+        //     QtControls.Button {
+        //         icon.name: "folder"
+        //         onClicked: {
+        //             iconDialog.open()
+        //         }
+        //     }
+        // }
 
         Item {
             Kirigami.FormData.isSection: true
@@ -237,13 +234,5 @@ KCM.SimpleKCM {
             currentIndex: 1
         }
 
-    }
-
-    KIconThemes.IconDialog {
-        id: iconDialog
-
-        onIconNameChanged: iconName => {
-            cfg_icon = iconName;
-        }
     }
 }
