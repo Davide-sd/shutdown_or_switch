@@ -5,8 +5,8 @@
  * SPDX-License-Identifier: GPL-2.0-only OR GPL-3.0-only OR LicenseRef-KDE-Accepted-GPL
  */
 
-import QtQuick 2.15
-import QtQuick.Controls 2.15 as QtControls
+import QtQuick
+import QtQuick.Controls as QtControls
 import QtQuick.Layouts
 import QtQuick.Dialogs
 

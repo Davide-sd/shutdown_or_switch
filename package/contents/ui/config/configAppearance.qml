@@ -4,26 +4,27 @@
  * SPDX-License-Identifier: GPL-2.0-only OR GPL-3.0-only OR LicenseRef-KDE-Accepted-GPL
  */
 
-import QtQuick 2.15
-import QtQuick.Controls 2.15 as QtControls
+import QtQuick
+import QtQuick.Controls as QtControls
 import QtQuick.Layouts
-import QtQuick.Dialogs
 
 import org.kde.kirigami as Kirigami
 import org.kde.kcmutils as KCM
 import org.kde.iconthemes as KIconThemes
 
 KCM.SimpleKCM {
-    property alias cfg_icon: iconWidgetText.text
-    property alias cfg_iconNewSession: iconNewSessionText.text
-    property alias cfg_iconLockScreen: iconLockScreenText.text
-    property alias cfg_iconLogOut: iconLogOutText.text
-    property alias cfg_iconShutDown: iconShutDownText.text
-    property alias cfg_iconReboot: iconRebootText.text
-    property alias cfg_iconSuspend: iconSuspendText.text
-    property alias cfg_iconTurnOffDisplay: iconTurnOffDisplayText.text
-    property alias cfg_iconSuspendThenHibernate: iconSuspendThenHibernateText.text
-    property alias cfg_iconHibernate: iconHibernateText.text
+    id: root
+
+    property alias cfg_icon: iconWidget.text
+    property alias cfg_iconNewSession: iconNewSession.text
+    property alias cfg_iconLockScreen: iconLockScreen.text
+    property alias cfg_iconLogOut: iconLogOut.text
+    property alias cfg_iconShutDown: iconShutDown.text
+    property alias cfg_iconReboot: iconReboot.text
+    property alias cfg_iconSuspend: iconSuspend.text
+    property alias cfg_iconTurnOffDisplay: iconTurnOffDisplay.text
+    property alias cfg_iconSuspendThenHibernate: iconSuspendThenHibernate.text
+    property alias cfg_iconHibernate: iconHibernate.text
 
     property string cfg_iconDefault
     property string cfg_iconNewSessionDefault
@@ -56,173 +57,74 @@ KCM.SimpleKCM {
                 Kirigami.FormData.isSection: true
             }
 
-            RowLayout {
-                Kirigami.FormData.label: i18nc("@title:label", "Widget Icon:")
-
-                QtControls.TextField {
-                    id: iconWidgetText
-                    implicitWidth: 300
-                }
-
-                QtControls.Button {
-                    icon.name: "folder"
-                    onClicked: {
-                        currentIconField = iconWidgetText;
-                        iconDialog.open()
-                    }
-                }
+            IconSelector {
+                id: iconWidget
+                label: i18nc("@title:label", "Widget Icon:")
+                iconDialog: iconDialog
+                parentConfigPage: root
             }
 
-            RowLayout {
-                Kirigami.FormData.label: i18nc("@title:label", "New Session:")
-
-                QtControls.TextField {
-                    id: iconNewSessionText
-                    implicitWidth: 300
-                }
-
-                QtControls.Button {
-                    icon.name: "folder"
-                    onClicked: {
-                        currentIconField = iconNewSessionText;
-                        iconDialog.open()
-                    }
-                }
+            IconSelector {
+                id: iconNewSession
+                label: i18nc("@title:label", "New Session:")
+                iconDialog: iconDialog
+                parentConfigPage: root
             }
 
-            RowLayout {
-                Kirigami.FormData.label: i18nc("@title:label", "Lock Screen:")
-
-                QtControls.TextField {
-                    id: iconLockScreenText
-                    implicitWidth: 300
-                }
-
-                QtControls.Button {
-                    icon.name: "folder"
-                    onClicked: {
-                        currentIconField = iconLockScreenText;
-                        iconDialog.open()
-                    }
-                }
+            IconSelector {
+                id: iconLockScreen
+                label: i18nc("@title:label", "Lock Screen:")
+                iconDialog: iconDialog
+                parentConfigPage: root
             }
 
-            RowLayout {
-                Kirigami.FormData.label: i18nc("@title:label", "Log Out:")
-
-                QtControls.TextField {
-                    id: iconLogOutText
-                    implicitWidth: 300
-                }
-
-                QtControls.Button {
-                    icon.name: "folder"
-                    onClicked: {
-                        currentIconField = iconLogOutText;
-                        iconDialog.open()
-                    }
-                }
-            }
-            RowLayout {
-                Kirigami.FormData.label: i18nc("@title:label", "Shut Down:")
-
-                QtControls.TextField {
-                    id: iconShutDownText
-                    implicitWidth: 300
-                }
-
-                QtControls.Button {
-                    icon.name: "folder"
-                    onClicked: {
-                        currentIconField = iconShutDownText;
-                        iconDialog.open()
-                    }
-                }
+            IconSelector {
+                id: iconLogOut
+                label: i18nc("@title:label", "Log Out:")
+                iconDialog: iconDialog
+                parentConfigPage: root
             }
 
-            RowLayout {
-                Kirigami.FormData.label: i18nc("@title:label", "Reboot:")
-
-                QtControls.TextField {
-                    id: iconRebootText
-                    implicitWidth: 300
-                }
-
-                QtControls.Button {
-                    icon.name: "folder"
-                    onClicked: {
-                        currentIconField = iconRebootText;
-                        iconDialog.open()
-                    }
-                }
+            IconSelector {
+                id: iconShutDown
+                label: i18nc("@title:label", "Shut Down:")
+                iconDialog: iconDialog
+                parentConfigPage: root
             }
 
-            RowLayout {
-                Kirigami.FormData.label: i18nc("@title:label", "Suspend:")
-
-                QtControls.TextField {
-                    id: iconSuspendText
-                    implicitWidth: 300
-                }
-
-                QtControls.Button {
-                    icon.name: "folder"
-                    onClicked: {
-                        currentIconField = iconSuspendText;
-                        iconDialog.open()
-                    }
-                }
+            IconSelector {
+                id: iconReboot
+                label: i18nc("@title:label", "Reboot:")
+                iconDialog: iconDialog
+                parentConfigPage: root
             }
 
-            RowLayout {
-                Kirigami.FormData.label: i18nc("@title:label", "Display:")
-
-                QtControls.TextField {
-                    id: iconTurnOffDisplayText
-                    implicitWidth: 300
-                }
-
-                QtControls.Button {
-                    icon.name: "folder"
-                    onClicked: {
-                        currentIconField = iconTurnOffDisplayText;
-                        iconDialog.open()
-                    }
-                }
+            IconSelector {
+                id: iconSuspend
+                label: i18nc("@title:label", "Suspend:")
+                iconDialog: iconDialog
+                parentConfigPage: root
             }
 
-            RowLayout {
-                Kirigami.FormData.label: i18nc("@title:label", "Suspend then Hibernate:")
-
-                QtControls.TextField {
-                    id: iconSuspendThenHibernateText
-                    implicitWidth: 300
-                }
-
-                QtControls.Button {
-                    icon.name: "folder"
-                    onClicked: {
-                        currentIconField = iconSuspendThenHibernateText;
-                        iconDialog.open()
-                    }
-                }
+            IconSelector {
+                id: iconTurnOffDisplay
+                label: i18nc("@title:label", "Display:")
+                iconDialog: iconDialog
+                parentConfigPage: root
             }
 
-            RowLayout {
-                Kirigami.FormData.label: i18nc("@title:label", "Hibernate:")
+            IconSelector {
+                id: iconSuspendThenHibernate
+                label: i18nc("@title:label", "Suspend then Hibernate:")
+                iconDialog: iconDialog
+                parentConfigPage: root
+            }
 
-                QtControls.TextField {
-                    id: iconHibernateText
-                    implicitWidth: 300
-                }
-
-                QtControls.Button {
-                    icon.name: "folder"
-                    onClicked: {
-                        currentIconField = iconHibernateText;
-                        iconDialog.open()
-                    }
-                }
+            IconSelector {
+                id: iconHibernate
+                label: i18nc("@title:label", "Hibernate:")
+                iconDialog: iconDialog
+                parentConfigPage: root
             }
 
             Item {
@@ -256,7 +158,6 @@ KCM.SimpleKCM {
             id: iconDialog
 
             onIconNameChanged: iconName => {
-                // cfg_iconLockScreen = iconName;
                 if (currentIconField) {
                     currentIconField.text = iconName;
                 }
