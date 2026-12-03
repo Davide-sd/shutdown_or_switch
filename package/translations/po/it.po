@@ -30,112 +30,175 @@ msgctxt "@title"
 msgid "General"
 msgstr "Generale"
 
-#: ../contents/ui/configGeneral.qml
+#: ../contents/config/config.qml
+msgctxt "@title"
+msgid "Appearance"
+msgstr "Aspetto"
+
+#: ../contents/ui/config/configAppearance.qml
+msgid "Type the name of the icons to be used or use the file dialog to select custom icons:"
+msgstr "Scrivi il nome dell'icona da utilizzare, oppure apri la finestra per selezionare un'icona:"
+
+#: ../contents/ui/config/configAppearance.qml
+msgctxt "@title:label"
+msgid "Widget Icon:"
+msgstr "Icona del Widget:"
+
+#: ../contents/ui/config/configAppearance.qml
+msgctxt "@title:label"
+msgid "New Session:"
+msgstr "Nuova Sessione:"
+
+#: ../contents/ui/config/configAppearance.qml
+msgctxt "@title:label"
+msgid "Lock Screen:"
+msgstr "Schermata di Blocco:"
+
+#: ../contents/ui/config/configAppearance.qml
+msgctxt "@title:label"
+msgid "Log Out:"
+msgstr "Esci:"
+
+#: ../contents/ui/config/configAppearance.qml
+msgctxt "@title:label"
+msgid "Shut Down:"
+msgstr "Spegni:"
+
+#: ../contents/ui/config/configAppearance.qml
+msgctxt "@title:label"
+msgid "Reboot:"
+msgstr "Riavvia:"
+
+#: ../contents/ui/config/configAppearance.qml
+msgctxt "@title:label"
+msgid "Suspend:"
+msgstr "Sospendi:"
+
+#: ../contents/ui/config/configAppearance.qml
+msgctxt "@title:label"
+msgid "Display:"
+msgstr "Display:"
+
+#: ../contents/ui/config/configAppearance.qml
+msgctxt "@title:label"
+msgid "Suspend then Hibernate:"
+msgstr "Sospendi & Iberna:"
+
+#: ../contents/ui/config/configAppearance.qml
+msgctxt "@title:label"
+msgid "Hibernate:"
+msgstr "Iberna:"
+
+#: ../contents/ui/config/configAppearance.qml ../contents/ui/config/configGeneral.qml
+msgid "Restore Defaults"
+msgstr "Ripristina Defaults"
+
+#: ../contents/ui/config/configGeneral.qml
 msgctxt "@title:label"
 msgid "Username style:"
 msgstr "Stile Nome Utente:"
 
-#: ../contents/ui/configGeneral.qml
+#: ../contents/ui/config/configGeneral.qml
 msgctxt "@option:radio"
 msgid "Full name (if available)"
 msgstr "Nome Completo (se disponibile)"
 
-#: ../contents/ui/configGeneral.qml
+#: ../contents/ui/config/configGeneral.qml
 msgctxt "@option:radio"
 msgid "Login username"
 msgstr "Nome Utente di Accesso"
 
-#: ../contents/ui/configGeneral.qml
+#: ../contents/ui/config/configGeneral.qml
 msgctxt "@title:label"
 msgid "Show:"
 msgstr "Mostra:"
 
-#: ../contents/ui/configGeneral.qml
+#: ../contents/ui/config/configGeneral.qml
 msgctxt "@option:radio"
 msgid "Name"
 msgstr "Nome"
 
-#: ../contents/ui/configGeneral.qml
+#: ../contents/ui/config/configGeneral.qml
 msgctxt "@option:radio"
 msgid "Icon"
 msgstr "Icona"
 
-#: ../contents/ui/configGeneral.qml
+#: ../contents/ui/config/configGeneral.qml
 msgctxt "@option:radio"
 msgid "Icon and Name"
 msgstr "Icona & Nome"
 
-#: ../contents/ui/configGeneral.qml
-msgctxt "@title:label"
-msgid "Icon:"
-msgstr "Icona:"
-
-#: ../contents/ui/configGeneral.qml
+#: ../contents/ui/config/configGeneral.qml
 msgctxt "@title:label"
 msgid "Menu Entries:"
 msgstr "Menu Opzioni:"
 
-#: ../contents/ui/configGeneral.qml
+#: ../contents/ui/config/configGeneral.qml
 msgctxt "@option:check"
 msgid "Users"
 msgstr "Utenti"
 
-#: ../contents/ui/configGeneral.qml
+#: ../contents/ui/config/configGeneral.qml
 msgctxt "@option:check"
 msgid "New Session"
 msgstr "Nuova Sessione"
 
-#: ../contents/ui/configGeneral.qml
+#: ../contents/ui/config/configGeneral.qml
 msgctxt "@option:check"
 msgid "Lock Screen"
 msgstr "Schermata di Blocco"
 
-#: ../contents/ui/configGeneral.qml
+#: ../contents/ui/config/configGeneral.qml
 msgctxt "@option:check"
 msgid "Log Out"
 msgstr "Esci"
 
-#: ../contents/ui/configGeneral.qml
+#: ../contents/ui/config/configGeneral.qml
 msgctxt "@option:check"
 msgid "Restart"
 msgstr "Riavvia"
 
-#: ../contents/ui/configGeneral.qml
+#: ../contents/ui/config/configGeneral.qml
 msgctxt "@option:check"
 msgid "Shutdown"
 msgstr "Spegni"
 
-#: ../contents/ui/configGeneral.qml
+#: ../contents/ui/config/configGeneral.qml
 msgctxt "@option:check"
 msgid "Suspend"
 msgstr "Sospendi"
 
-#: ../contents/ui/configGeneral.qml
+#: ../contents/ui/config/configGeneral.qml
+msgctxt "@option:check"
+msgid "Turn Off Displays"
+msgstr "Spegni gli Schermi"
+
+#: ../contents/ui/config/configGeneral.qml
 msgctxt "@option:check"
 msgid "Suspend then Hibernate"
 msgstr "Sospendi & Iberna"
 
-#: ../contents/ui/configGeneral.qml
+#: ../contents/ui/config/configGeneral.qml
 msgctxt "@option:check"
 msgid "Hibernate"
 msgstr "Iberna"
 
-#: ../contents/ui/configGeneral.qml
+#: ../contents/ui/config/configGeneral.qml
 msgctxt "@title:label"
 msgid "Show text on Menu Entries:"
 msgstr "Mostra testo nelle voci del Menu:"
 
-#: ../contents/ui/configGeneral.qml
+#: ../contents/ui/config/configGeneral.qml
 msgctxt "@title:label"
 msgid "Confirmation on Shutdown:"
 msgstr "Conferma Spegnimento:"
 
-#: ../contents/ui/configGeneral.qml
+#: ../contents/ui/config/configGeneral.qml
 msgctxt "@title:label"
 msgid "Confirmation on Reboot:"
 msgstr "Conferma Riavvio:"
 
-#: ../contents/ui/configGeneral.qml
+#: ../contents/ui/config/configGeneral.qml
 msgctxt "@title:label"
 msgid "Confirmation on Logout:"
 msgstr "Conferma uscita:"
@@ -197,3 +260,8 @@ msgstr "Sospendi & Iberna"
 msgctxt "@action"
 msgid "Hibernate"
 msgstr "Iberna"
+
+#: ../contents/ui/main.qml
+msgctxt "@action"
+msgid "Turn Off Displays"
+msgstr "Spegni gli Schermi"

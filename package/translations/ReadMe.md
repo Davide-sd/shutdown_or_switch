@@ -4,7 +4,7 @@
 
 |  Locale  |  Lines  | % Done|
 |----------|---------|-------|
-| Template |      37 |       |
+| Template |      51 |       |
 
 
 ## New Translations

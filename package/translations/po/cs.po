@@ -31,112 +31,175 @@ msgctxt "@title"
 msgid "General"
 msgstr "Obecné"
 
-#: ../contents/ui/configGeneral.qml
+#: ../contents/config/config.qml
+msgctxt "@title"
+msgid "Appearance"
+msgstr "Vzhled"
+
+#: ../contents/ui/config/configAppearance.qml
+msgid "Type the name of the icons to be used or use the file dialog to select custom icons:"
+msgstr "Zadejte názvy ikon, které chcete použít, nebo vyberte vlastní ikony pomocí dialogového okna pro výběr souborů:"
+
+#: ../contents/ui/config/configAppearance.qml
+msgctxt "@title:label"
+msgid "Widget Icon:"
+msgstr "Ikona widgetu:"
+
+#: ../contents/ui/config/configAppearance.qml
+msgctxt "@title:label"
+msgid "New Session:"
+msgstr "Nové sezení:"
+
+#: ../contents/ui/config/configAppearance.qml
+msgctxt "@title:label"
+msgid "Lock Screen:"
+msgstr "Uzamknout obrazovku:"
+
+#: ../contents/ui/config/configAppearance.qml
+msgctxt "@title:label"
+msgid "Log Out:"
+msgstr "Odhlásit se:"
+
+#: ../contents/ui/config/configAppearance.qml
+msgctxt "@title:label"
+msgid "Shut Down:"
+msgstr "Vypnout:"
+
+#: ../contents/ui/config/configAppearance.qml
+msgctxt "@title:label"
+msgid "Reboot:"
+msgstr "Restartovat:"
+
+#: ../contents/ui/config/configAppearance.qml
+msgctxt "@title:label"
+msgid "Suspend:"
+msgstr "Uspat:"
+
+#: ../contents/ui/config/configAppearance.qml
+msgctxt "@title:label"
+msgid "Display:"
+msgstr "Displej:"
+
+#: ../contents/ui/config/configAppearance.qml
+msgctxt "@title:label"
+msgid "Suspend then Hibernate:"
+msgstr "Uspat a poté hibernovat:"
+
+#: ../contents/ui/config/configAppearance.qml
+msgctxt "@title:label"
+msgid "Hibernate:"
+msgstr "Hibernovat:"
+
+#: ../contents/ui/config/configAppearance.qml ../contents/ui/config/configGeneral.qml
+msgid "Restore Defaults"
+msgstr "Obnovit výchozí nastavení"
+
+#: ../contents/ui/config/configGeneral.qml
 msgctxt "@title:label"
 msgid "Username style:"
 msgstr "Styl uživatelského jména:"
 
-#: ../contents/ui/configGeneral.qml
+#: ../contents/ui/config/configGeneral.qml
 msgctxt "@option:radio"
 msgid "Full name (if available)"
 msgstr "Celé jméno (pokud je dostupné)"
 
-#: ../contents/ui/configGeneral.qml
+#: ../contents/ui/config/configGeneral.qml
 msgctxt "@option:radio"
 msgid "Login username"
 msgstr "Přihlašovací jméno"
 
-#: ../contents/ui/configGeneral.qml
+#: ../contents/ui/config/configGeneral.qml
 msgctxt "@title:label"
 msgid "Show:"
 msgstr "Zobrazit:"
 
-#: ../contents/ui/configGeneral.qml
+#: ../contents/ui/config/configGeneral.qml
 msgctxt "@option:radio"
 msgid "Name"
 msgstr "Jméno"
 
-#: ../contents/ui/configGeneral.qml
+#: ../contents/ui/config/configGeneral.qml
 msgctxt "@option:radio"
 msgid "Icon"
 msgstr "Ikonu"
 
-#: ../contents/ui/configGeneral.qml
+#: ../contents/ui/config/configGeneral.qml
 msgctxt "@option:radio"
 msgid "Icon and Name"
 msgstr "Ikonu a jméno"
 
-#: ../contents/ui/configGeneral.qml
-msgctxt "@title:label"
-msgid "Icon:"
-msgstr "Ikona:"
-
-#: ../contents/ui/configGeneral.qml
+#: ../contents/ui/config/configGeneral.qml
 msgctxt "@title:label"
 msgid "Menu Entries:"
 msgstr "Obsah nabídky:"
 
-#: ../contents/ui/configGeneral.qml
+#: ../contents/ui/config/configGeneral.qml
 msgctxt "@option:check"
 msgid "Users"
 msgstr "Uživatelé"
 
-#: ../contents/ui/configGeneral.qml
+#: ../contents/ui/config/configGeneral.qml
 msgctxt "@option:check"
 msgid "New Session"
 msgstr "Nové sezení"
 
-#: ../contents/ui/configGeneral.qml
+#: ../contents/ui/config/configGeneral.qml
 msgctxt "@option:check"
 msgid "Lock Screen"
 msgstr "Uzamknout"
 
-#: ../contents/ui/configGeneral.qml
+#: ../contents/ui/config/configGeneral.qml
 msgctxt "@option:check"
 msgid "Log Out"
 msgstr "Odhlásit se"
 
-#: ../contents/ui/configGeneral.qml
+#: ../contents/ui/config/configGeneral.qml
 msgctxt "@option:check"
 msgid "Restart"
 msgstr "Restartovat"
 
-#: ../contents/ui/configGeneral.qml
+#: ../contents/ui/config/configGeneral.qml
 msgctxt "@option:check"
 msgid "Shutdown"
 msgstr "Vypnout"
 
-#: ../contents/ui/configGeneral.qml
+#: ../contents/ui/config/configGeneral.qml
 msgctxt "@option:check"
 msgid "Suspend"
 msgstr "Uspat"
 
-#: ../contents/ui/configGeneral.qml
+#: ../contents/ui/config/configGeneral.qml
+msgctxt "@option:check"
+msgid "Turn Off Displays"
+msgstr "Vypnout displeje"
+
+#: ../contents/ui/config/configGeneral.qml
 msgctxt "@option:check"
 msgid "Suspend then Hibernate"
 msgstr "Uspat a hibernovat"
 
-#: ../contents/ui/configGeneral.qml
+#: ../contents/ui/config/configGeneral.qml
 msgctxt "@option:check"
 msgid "Hibernate"
 msgstr "Hibernovat"
 
-#: ../contents/ui/configGeneral.qml
+#: ../contents/ui/config/configGeneral.qml
 msgctxt "@title:label"
 msgid "Show text on Menu Entries:"
 msgstr "Zobrazit text u položek nabídky:"
 
-#: ../contents/ui/configGeneral.qml
+#: ../contents/ui/config/configGeneral.qml
 msgctxt "@title:label"
 msgid "Confirmation on Shutdown:"
 msgstr "Potvrzení při vypnutí:"
 
-#: ../contents/ui/configGeneral.qml
+#: ../contents/ui/config/configGeneral.qml
 msgctxt "@title:label"
 msgid "Confirmation on Reboot:"
 msgstr "Potvrzení při restartu:"
 
-#: ../contents/ui/configGeneral.qml
+#: ../contents/ui/config/configGeneral.qml
 msgctxt "@title:label"
 msgid "Confirmation on Logout:"
 msgstr "Potvrzení při odhlášení:"
@@ -198,3 +261,8 @@ msgstr "Uspat a hibernovat"
 msgctxt "@action"
 msgid "Hibernate"
 msgstr "Hibernovat"
+
+#: ../contents/ui/main.qml
+msgctxt "@action"
+msgid "Turn Off Displays"
+msgstr "Vypnout displeje"

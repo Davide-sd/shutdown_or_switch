@@ -31,112 +31,175 @@ msgctxt "@title"
 msgid "General"
 msgstr "Général"
 
-#: ../contents/ui/configGeneral.qml
+#: ../contents/config/config.qml
+msgctxt "@title"
+msgid "Appearance"
+msgstr "Apparence"
+
+#: ../contents/ui/config/configAppearance.qml
+msgid "Type the name of the icons to be used or use the file dialog to select custom icons:"
+msgstr "Saisissez le nom des icônes à utiliser ou utilisez la boîte de dialogue de sélection de fichier pour choisir des icônes personnalisées:"
+
+#: ../contents/ui/config/configAppearance.qml
+msgctxt "@title:label"
+msgid "Widget Icon:"
+msgstr "Icône du widget:"
+
+#: ../contents/ui/config/configAppearance.qml
+msgctxt "@title:label"
+msgid "New Session:"
+msgstr "Nouvelle session:"
+
+#: ../contents/ui/config/configAppearance.qml
+msgctxt "@title:label"
+msgid "Lock Screen:"
+msgstr "Verrouiller l'écran:"
+
+#: ../contents/ui/config/configAppearance.qml
+msgctxt "@title:label"
+msgid "Log Out:"
+msgstr "Se déconnecter:"
+
+#: ../contents/ui/config/configAppearance.qml
+msgctxt "@title:label"
+msgid "Shut Down:"
+msgstr "Éteindre:"
+
+#: ../contents/ui/config/configAppearance.qml
+msgctxt "@title:label"
+msgid "Reboot:"
+msgstr "Redémarrer:"
+
+#: ../contents/ui/config/configAppearance.qml
+msgctxt "@title:label"
+msgid "Suspend:"
+msgstr "Mettre en veille:"
+
+#: ../contents/ui/config/configAppearance.qml
+msgctxt "@title:label"
+msgid "Display:"
+msgstr "Display:"
+
+#: ../contents/ui/config/configAppearance.qml
+msgctxt "@title:label"
+msgid "Suspend then Hibernate:"
+msgstr "Mettre en veille puis hiberner:"
+
+#: ../contents/ui/config/configAppearance.qml
+msgctxt "@title:label"
+msgid "Hibernate:"
+msgstr "Hiberner:"
+
+#: ../contents/ui/config/configAppearance.qml ../contents/ui/config/configGeneral.qml
+msgid "Restore Defaults"
+msgstr "Restaurer les paramètres par défaut"
+
+#: ../contents/ui/config/configGeneral.qml
 msgctxt "@title:label"
 msgid "Username style:"
 msgstr "Style du nom d'utilisateur:"
 
-#: ../contents/ui/configGeneral.qml
+#: ../contents/ui/config/configGeneral.qml
 msgctxt "@option:radio"
 msgid "Full name (if available)"
 msgstr "Nom complet (si disponible)"
 
-#: ../contents/ui/configGeneral.qml
+#: ../contents/ui/config/configGeneral.qml
 msgctxt "@option:radio"
 msgid "Login username"
 msgstr "Nom d'utilisateur de connexion"
 
-#: ../contents/ui/configGeneral.qml
+#: ../contents/ui/config/configGeneral.qml
 msgctxt "@title:label"
 msgid "Show:"
 msgstr "Afficher:"
 
-#: ../contents/ui/configGeneral.qml
+#: ../contents/ui/config/configGeneral.qml
 msgctxt "@option:radio"
 msgid "Name"
 msgstr "Nom"
 
-#: ../contents/ui/configGeneral.qml
+#: ../contents/ui/config/configGeneral.qml
 msgctxt "@option:radio"
 msgid "Icon"
 msgstr "Icône"
 
-#: ../contents/ui/configGeneral.qml
+#: ../contents/ui/config/configGeneral.qml
 msgctxt "@option:radio"
 msgid "Icon and Name"
 msgstr "Icône et nom"
 
-#: ../contents/ui/configGeneral.qml
-msgctxt "@title:label"
-msgid "Icon:"
-msgstr "Icône:"
-
-#: ../contents/ui/configGeneral.qml
+#: ../contents/ui/config/configGeneral.qml
 msgctxt "@title:label"
 msgid "Menu Entries:"
 msgstr "Entrées du menu:"
 
-#: ../contents/ui/configGeneral.qml
+#: ../contents/ui/config/configGeneral.qml
 msgctxt "@option:check"
 msgid "Users"
 msgstr "Utilisateurs"
 
-#: ../contents/ui/configGeneral.qml
+#: ../contents/ui/config/configGeneral.qml
 msgctxt "@option:check"
 msgid "New Session"
 msgstr "Nouvelle session"
 
-#: ../contents/ui/configGeneral.qml
+#: ../contents/ui/config/configGeneral.qml
 msgctxt "@option:check"
 msgid "Lock Screen"
 msgstr "Verrouiller l'écran"
 
-#: ../contents/ui/configGeneral.qml
+#: ../contents/ui/config/configGeneral.qml
 msgctxt "@option:check"
 msgid "Log Out"
 msgstr "Se déconnecter"
 
-#: ../contents/ui/configGeneral.qml
+#: ../contents/ui/config/configGeneral.qml
 msgctxt "@option:check"
 msgid "Restart"
 msgstr "Redémarrer"
 
-#: ../contents/ui/configGeneral.qml
+#: ../contents/ui/config/configGeneral.qml
 msgctxt "@option:check"
 msgid "Shutdown"
 msgstr "Éteindre"
 
-#: ../contents/ui/configGeneral.qml
+#: ../contents/ui/config/configGeneral.qml
 msgctxt "@option:check"
 msgid "Suspend"
 msgstr "Mettre en veille"
 
-#: ../contents/ui/configGeneral.qml
+#: ../contents/ui/config/configGeneral.qml
+msgctxt "@option:check"
+msgid "Turn Off Displays"
+msgstr "Éteindre les écrans"
+
+#: ../contents/ui/config/configGeneral.qml
 msgctxt "@option:check"
 msgid "Suspend then Hibernate"
 msgstr "Mettre en veille puis hiberner"
 
-#: ../contents/ui/configGeneral.qml
+#: ../contents/ui/config/configGeneral.qml
 msgctxt "@option:check"
 msgid "Hibernate"
 msgstr "Hiberner"
 
-#: ../contents/ui/configGeneral.qml
+#: ../contents/ui/config/configGeneral.qml
 msgctxt "@title:label"
 msgid "Show text on Menu Entries:"
 msgstr "Afficher le texte sur les entrées du menu:"
 
-#: ../contents/ui/configGeneral.qml
+#: ../contents/ui/config/configGeneral.qml
 msgctxt "@title:label"
 msgid "Confirmation on Shutdown:"
 msgstr "Confirmation pour l'extinction:"
 
-#: ../contents/ui/configGeneral.qml
+#: ../contents/ui/config/configGeneral.qml
 msgctxt "@title:label"
 msgid "Confirmation on Reboot:"
 msgstr "Confirmation pour le redémarrage:"
 
-#: ../contents/ui/configGeneral.qml
+#: ../contents/ui/config/configGeneral.qml
 msgctxt "@title:label"
 msgid "Confirmation on Logout:"
 msgstr "Confirmation pour la déconnexion:"
@@ -198,3 +261,8 @@ msgstr "Mettre en veille puis hiberner"
 msgctxt "@action"
 msgid "Hibernate"
 msgstr "Hiberner"
+
+#: ../contents/ui/main.qml
+msgctxt "@action"
+msgid "Turn Off Displays"
+msgstr "Éteindre les écrans"
