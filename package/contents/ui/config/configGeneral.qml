@@ -214,5 +214,34 @@ KCM.SimpleKCM {
             currentIndex: 1
         }
 
+        Item {
+            Kirigami.FormData.isSection: true
+        }
+
+        QtControls.Button {
+            text: i18n("Restore Defaults")
+            icon.name: "edit-undo"
+
+            onClicked: {
+                cfg_showIcon = cfg_showIconDefault
+                cfg_showName = cfg_showNameDefault
+                cfg_showFullName = cfg_showFullNameDefault
+                cfg_shutdownConfirmation = cfg_shutdownConfirmationDefault
+                cfg_rebootConfirmation = cfg_rebootConfirmationDefault
+                cfg_logoutConfirmation = cfg_logoutConfirmationDefault
+                cfg_showNewSession = cfg_showNewSessionDefault
+                cfg_showLockScreen = cfg_showLockScreenDefault
+                cfg_showLogOut = cfg_showLogOutDefault
+                cfg_showRestart = cfg_showRestartDefault
+                cfg_showShutdown = cfg_showShutdownDefault
+                cfg_showSuspend = cfg_showSuspendDefault
+                cfg_showTurnOffDisplays = cfg_showTurnOffDisplaysDefault
+                cfg_showSuspendThenHibernate = cfg_showSuspendThenHibernateDefault
+                cfg_showHibernate = cfg_showHibernateDefault
+                cfg_showUsers = cfg_showUsersDefault
+                cfg_showText = cfg_showTextDefault
+            }
+        }
+
     }
 }

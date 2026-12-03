@@ -25,6 +25,17 @@ KCM.SimpleKCM {
     property alias cfg_iconSuspendThenHibernate: iconSuspendThenHibernateText.text
     property alias cfg_iconHibernate: iconHibernateText.text
 
+    property string cfg_iconDefault
+    property string cfg_iconNewSessionDefault
+    property string cfg_iconLockScreenDefault
+    property string cfg_iconLogOutDefault
+    property string cfg_iconShutDownDefault
+    property string cfg_iconRebootDefault
+    property string cfg_iconSuspendDefault
+    property string cfg_iconTurnOffDisplayDefault
+    property string cfg_iconSuspendThenHibernateDefault
+    property string cfg_iconHibernateDefault
+
     // this allows to use only one KIconThemes.IconDialog
     property var currentIconField: null
 
@@ -214,6 +225,27 @@ KCM.SimpleKCM {
                 }
             }
 
+            Item {
+                Kirigami.FormData.isSection: true
+            }
+
+            QtControls.Button {
+                text: i18n("Restore Defaults")
+                icon.name: "edit-undo"
+
+                onClicked: {
+                    cfg_icon = cfg_iconDefault
+                    cfg_iconNewSession = cfg_iconNewSessionDefault
+                    cfg_iconLockScreen = cfg_iconLockScreenDefault
+                    cfg_iconLogOut = cfg_iconLogOutDefault
+                    cfg_iconShutDown = cfg_iconShutDownDefault
+                    cfg_iconReboot = cfg_iconRebootDefault
+                    cfg_iconSuspend = cfg_iconSuspendDefault
+                    cfg_iconTurnOffDisplay = cfg_iconTurnOffDisplayDefault
+                    cfg_iconSuspendThenHibernate = cfg_iconSuspendThenHibernateDefault
+                    cfg_iconHibernate = cfg_iconHibernateDefault
+                }
+            }
         }
 
         Item { // tighten layout
