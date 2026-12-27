@@ -1,0 +1,268 @@
+# Translation of shutdownorswitch in German
+# Copyright (C) 2026
+# This file is distributed under the same license as the shutdownorswitch package.
+# Martin Cosyns <martin.cosyns@gmail.com>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: shutdownorswitch 1.1.4\n"
+"Report-Msgid-Bugs-To: https://github.com/Davide-sd/shutdown_or_switch\n"
+"POT-Creation-Date: 2025-10-09 09:55+0200\n"
+"PO-Revision-Date: 2026-12-27 22:20+0100\n"
+"Last-Translator: Gaetano Orciuoli - Nino Di Mario  <nino3084@gmail.com>\n"
+"Language-Team: German <kde-i18n-de@kde.org>\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: ../metadata.json
+msgid "Shutdown or Switch"
+msgstr "Herunterfahren oder Wechseln"
+
+#: ../metadata.json
+msgid "Quickly switch between different users and access shutdown options"
+msgstr "Schnell zwischen verschiedenen Benutzern wechseln und auf Optionen zum Herunterfahren zugreifen"
+
+#: ../contents/config/config.qml
+msgctxt "@title"
+msgid "General"
+msgstr "Allgemein"
+
+#: ../contents/config/config.qml
+msgctxt "@title"
+msgid "Appearance"
+msgstr "Erscheinungsbild"
+
+#: ../contents/ui/config/configAppearance.qml
+msgid "Type the name of the icons to be used or use the file dialog to select custom icons:"
+msgstr "Geben Sie den Namen der zu verwendenden Symbole ein oder wählen Sie über den Dateidialog eigene Symbole aus:"
+
+#: ../contents/ui/config/configAppearance.qml
+msgctxt "@title:label"
+msgid "Widget Icon:"
+msgstr "Miniprogramm-Symbol:"
+
+#: ../contents/ui/config/configAppearance.qml
+msgctxt "@title:label"
+msgid "New Session:"
+msgstr "Neue Sitzung:"
+
+#: ../contents/ui/config/configAppearance.qml
+msgctxt "@title:label"
+msgid "Lock Screen:"
+msgstr "Bildschirm sperren:"
+
+#: ../contents/ui/config/configAppearance.qml
+msgctxt "@title:label"
+msgid "Log Out:"
+msgstr "Abmelden:"
+
+#: ../contents/ui/config/configAppearance.qml
+msgctxt "@title:label"
+msgid "Shut Down:"
+msgstr "Herunterfahren:"
+
+#: ../contents/ui/config/configAppearance.qml
+msgctxt "@title:label"
+msgid "Reboot:"
+msgstr "Neustart:"
+
+#: ../contents/ui/config/configAppearance.qml
+msgctxt "@title:label"
+msgid "Suspend:"
+msgstr "Bereitschaft:"
+
+#: ../contents/ui/config/configAppearance.qml
+msgctxt "@title:label"
+msgid "Display:"
+msgstr "Bildschirm:"
+
+#: ../contents/ui/config/configAppearance.qml
+msgctxt "@title:label"
+msgid "Suspend then Hibernate:"
+msgstr "Bereitschaft, dann Ruhezustand:"
+
+#: ../contents/ui/config/configAppearance.qml
+msgctxt "@title:label"
+msgid "Hibernate:"
+msgstr "Ruhezustand:"
+
+#: ../contents/ui/config/configAppearance.qml ../contents/ui/config/configGeneral.qml
+msgid "Restore Defaults"
+msgstr "Standardwerte wiederherstellen"
+
+#: ../contents/ui/config/configGeneral.qml
+msgctxt "@title:label"
+msgid "Username style:"
+msgstr "Benutzernamen-Stil:"
+
+#: ../contents/ui/config/configGeneral.qml
+msgctxt "@option:radio"
+msgid "Full name (if available)"
+msgstr "Vollständiger Name (falls verfügbar)"
+
+#: ../contents/ui/config/configGeneral.qml
+msgctxt "@option:radio"
+msgid "Login username"
+msgstr "Anmeldename"
+
+#: ../contents/ui/config/configGeneral.qml
+msgctxt "@title:label"
+msgid "Show:"
+msgstr "Anzeigen:"
+
+#: ../contents/ui/config/configGeneral.qml
+msgctxt "@option:radio"
+msgid "Name"
+msgstr "Name"
+
+#: ../contents/ui/config/configGeneral.qml
+msgctxt "@option:radio"
+msgid "Icon"
+msgstr "Symbol"
+
+#: ../contents/ui/config/configGeneral.qml
+msgctxt "@option:radio"
+msgid "Icon and Name"
+msgstr "Symbol und Name"
+
+#: ../contents/ui/config/configGeneral.qml
+msgctxt "@title:label"
+msgid "Menu Entries:"
+msgstr "Menüeinträge:"
+
+#: ../contents/ui/config/configGeneral.qml
+msgctxt "@option:check"
+msgid "Users"
+msgstr "Benutzer"
+
+#: ../contents/ui/config/configGeneral.qml
+msgctxt "@option:check"
+msgid "New Session"
+msgstr "Neue Sitzung"
+
+#: ../contents/ui/config/configGeneral.qml
+msgctxt "@option:check"
+msgid "Lock Screen"
+msgstr "Bildschirm sperren"
+
+#: ../contents/ui/config/configGeneral.qml
+msgctxt "@option:check"
+msgid "Log Out"
+msgstr "Abmelden"
+
+#: ../contents/ui/config/configGeneral.qml
+msgctxt "@option:check"
+msgid "Restart"
+msgstr "Neustart"
+
+#: ../contents/ui/config/configGeneral.qml
+msgctxt "@option:check"
+msgid "Shutdown"
+msgstr "Herunterfahren"
+
+#: ../contents/ui/config/configGeneral.qml
+msgctxt "@option:check"
+msgid "Suspend"
+msgstr "Bereitschaft"
+
+#: ../contents/ui/config/configGeneral.qml
+msgctxt "@option:check"
+msgid "Turn Off Displays"
+msgstr "Bildschirme ausschalten"
+
+#: ../contents/ui/config/configGeneral.qml
+msgctxt "@option:check"
+msgid "Suspend then Hibernate"
+msgstr "Bereitschaft, dann Ruhezustand"
+
+#: ../contents/ui/config/configGeneral.qml
+msgctxt "@option:check"
+msgid "Hibernate"
+msgstr "Ruhezustand"
+
+#: ../contents/ui/config/configGeneral.qml
+msgctxt "@title:label"
+msgid "Show text on Menu Entries:"
+msgstr "Text bei Menüeinträgen anzeigen:"
+
+#: ../contents/ui/config/configGeneral.qml
+msgctxt "@title:label"
+msgid "Confirmation on Shutdown:"
+msgstr "Bestätigung beim Herunterfahren:"
+
+#: ../contents/ui/config/configGeneral.qml
+msgctxt "@title:label"
+msgid "Confirmation on Reboot:"
+msgstr "Bestätigung beim Neustart:"
+
+#: ../contents/ui/config/configGeneral.qml
+msgctxt "@title:label"
+msgid "Confirmation on Logout:"
+msgstr "Bestätigung beim Abmelden:"
+
+#: ../contents/ui/main.qml
+msgid "You are logged in as <b>%1</b>"
+msgstr "Sie sind als <b>%1</b> angemeldet"
+
+#: ../contents/ui/main.qml
+msgid "Current user"
+msgstr "Aktueller Benutzer"
+
+#: ../contents/ui/main.qml
+msgctxt "Nobody logged in on that session"
+msgid "Unused"
+msgstr "Unbenutzt"
+
+#: ../contents/ui/main.qml
+msgctxt "@action:button"
+msgid "Switch to User %1"
+msgstr "Zu Benutzer %1 wechseln"
+
+#: ../contents/ui/main.qml
+msgctxt "@action"
+msgid "New Session"
+msgstr "Neue Sitzung"
+
+#: ../contents/ui/main.qml
+msgctxt "@action"
+msgid "Lock Screen"
+msgstr "Bildschirm sperren"
+
+#: ../contents/ui/main.qml
+msgctxt "@action"
+msgid "Log Out"
+msgstr "Abmelden"
+
+#: ../contents/ui/main.qml
+msgctxt "@action"
+msgid "Reboot"
+msgstr "Neustart"
+
+#: ../contents/ui/main.qml
+msgctxt "@action"
+msgid "Shutdown"
+msgstr "Herunterfahren"
+
+#: ../contents/ui/main.qml
+msgctxt "@action"
+msgid "Suspend"
+msgstr "Bereitschaft"
+
+#: ../contents/ui/main.qml
+msgctxt "@action"
+msgid "Turn Off Displays"
+msgstr "Bildschirme ausschalten"
+
+#: ../contents/ui/main.qml
+msgctxt "@action"
+msgid "Suspend then Hibernate"
+msgstr "Bereitschaft, dann Ruhezustand"
+
+#: ../contents/ui/main.qml
+msgctxt "@action"
+msgid "Hibernate"
+msgstr "Ruhezustand"
